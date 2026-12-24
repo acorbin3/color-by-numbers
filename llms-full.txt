@@ -10,100 +10,100 @@ Color by Numbers is a mobile app by Backflipped Studios LLC (https://backflipped
 
 ## Features
 
-- [Color by Numbers overview](https://acorbin3.github.io/color-by-numbers/): A color by number app for kids aged 2 to 5. Pick a paint pot, tap the matching shapes. No reading, no ads, 1,800+ pictures. Free to download.
-- [A coloring app for 2 year olds, where any tap colors](https://acorbin3.github.io/color-by-numbers/coloring-app-2-year-olds/): A coloring app for 2 year olds. With Easy mode on, any tap fills a shape with the right color. Big shapes, nothing to read, no ads. On Google Play.
-- [A coloring app with no reading, for kids who can't read yet](https://acorbin3.github.io/color-by-numbers/coloring-app-no-reading/): A coloring app with no reading for ages 2 to 5. Picture buttons, hints that appear by themselves, and no error messages. Free to download on Google Play.
-- [A toddler coloring app with no ads](https://acorbin3.github.io/color-by-numbers/toddler-coloring-app-no-ads/): A toddler coloring app with no ads on free or paid pictures, no links out, and purchases locked behind a grown-ups question. Get it on Google Play.
-- [A kids coloring app with no data collection about your child](https://acorbin3.github.io/color-by-numbers/coloring-app-no-data-collection/): A kids coloring app with no data collection about your child: no accounts, no analytics, progress kept on the device. See exactly what goes online.
-- [An offline coloring app for toddlers, for planes and car rides](https://acorbin3.github.io/color-by-numbers/offline-coloring-app-toddlers/): An offline coloring app for toddlers. Pictures on the device open and save with no Wi-Fi, so it works on planes and car rides. Get it on Google Play.
-- [Pixel art coloring for kids, where one tap fills a whole block](https://acorbin3.github.io/color-by-numbers/pixel-art-coloring-kids/): Pixel art coloring for kids aged 2 to 5. One tap fills a whole block of same-number squares, so small fingers can finish a picture. On Google Play.
+- [Color by Numbers overview](https://backflippedstudios.com/color-by-numbers/): A color by number app for kids aged 2 to 5. Pick a paint pot, tap the matching shapes. No reading, no ads, 1,800+ pictures. Free to download.
+- [A coloring app for 2 year olds, where any tap colors](https://backflippedstudios.com/color-by-numbers/coloring-app-2-year-olds/): A coloring app for 2 year olds. With Easy mode on, any tap fills a shape with the right color. Big shapes, nothing to read, no ads. On Google Play.
+- [A coloring app with no reading, for kids who can't read yet](https://backflippedstudios.com/color-by-numbers/coloring-app-no-reading/): A coloring app with no reading for ages 2 to 5. Picture buttons, hints that appear by themselves, and no error messages. Free to download on Google Play.
+- [A toddler coloring app with no ads](https://backflippedstudios.com/color-by-numbers/toddler-coloring-app-no-ads/): A toddler coloring app with no ads on free or paid pictures, no links out, and purchases locked behind a grown-ups question. Get it on Google Play.
+- [A kids coloring app with no data collection about your child](https://backflippedstudios.com/color-by-numbers/coloring-app-no-data-collection/): A kids coloring app with no data collection about your child: no accounts, no analytics, progress kept on the device. See exactly what goes online.
+- [An offline coloring app for toddlers, for planes and car rides](https://backflippedstudios.com/color-by-numbers/offline-coloring-app-toddlers/): An offline coloring app for toddlers. Pictures on the device open and save with no Wi-Fi, so it works on planes and car rides. Get it on Google Play.
+- [Pixel art coloring for kids, where one tap fills a whole block](https://backflippedstudios.com/color-by-numbers/pixel-art-coloring-kids/): Pixel art coloring for kids aged 2 to 5. One tap fills a whole block of same-number squares, so small fingers can finish a picture. On Google Play.
 
 ## Guides
 
-- [What is color by number, and how does it work for young kids?](https://acorbin3.github.io/color-by-numbers/guides/what-is-color-by-number/): How a numbered picture and a color key work, and why a child can do it before they can read.
-- [How to keep a toddler busy on a plane](https://acorbin3.github.io/color-by-numbers/guides/keep-toddler-busy-on-plane/): A packing list of small activities, how to pace them through a flight, and how to prepare a tablet that works with no connection.
-- [How to tell if a kids app has ads or in-app purchase traps](https://acorbin3.github.io/color-by-numbers/guides/how-to-tell-kids-app-has-ads/): What the store labels show, what they leave out, and a five-minute test to run before your child plays.
-- [What data do kids apps collect, and how can you check?](https://acorbin3.github.io/color-by-numbers/guides/what-data-kids-apps-collect/): The kinds of data a children's app can gather, where the store privacy labels are, and what they leave out.
-- [How to lock a phone or tablet to one app for a toddler](https://acorbin3.github.io/color-by-numbers/guides/lock-phone-to-one-app-toddler/): Step-by-step Guided Access on iPhone and iPad, app pinning on Android, and the things locking to one app does not cover.
-- [How to stop kids making in-app purchases](https://acorbin3.github.io/color-by-numbers/guides/stop-kids-in-app-purchases/): The Google Play and Screen Time settings that stop a child spending money in an app, and what those settings do not cover.
-- [How to check if an app works offline before a trip](https://acorbin3.github.io/color-by-numbers/guides/check-app-works-offline/): Why apps stop working without a connection, and an airplane mode test that shows which ones will survive a flight.
-- [Number recognition activities for preschoolers to try at home](https://acorbin3.github.io/color-by-numbers/guides/number-recognition-activities-at-home/): Low-prep number hunts, matching games, movement games and art ideas for a preschooler, with no worksheets needed.
-- [Easy pixel art for young kids: what it is and how to start](https://acorbin3.github.io/color-by-numbers/guides/pixel-art-for-young-kids/): What pixel art is, and ways a preschooler can make it with squared paper, sticky notes, blocks or a tablet.
-- [Quiet time activities for toddlers and preschoolers](https://acorbin3.github.io/color-by-numbers/guides/quiet-time-activities-toddlers/): Calm, low-noise things a child aged 2 to 5 can do alone, and how to set up a quiet time routine.
-- [What is a parental gate in a kids app?](https://acorbin3.github.io/color-by-numbers/guides/what-is-a-parental-gate/): What the adults-only question in a children's app is for, what it protects, and where its limits are.
-- [What to look for in apps for 2 year olds](https://acorbin3.github.io/color-by-numbers/guides/choosing-apps-for-2-year-old/): A parent's checklist for a toddler's first apps: usability, ads and purchases, data, pacing and a five-minute test.
-- [How to end screen time without a tantrum](https://acorbin3.github.io/color-by-numbers/guides/end-screen-time-without-tantrum/): Practical ways to make the end of a toddler's screen time more predictable, and what to do when the protest comes anyway.
-- [How free trials work in kids apps, and how to cancel](https://acorbin3.github.io/color-by-numbers/guides/kids-app-free-trial-cancel/): When a free trial turns into a charge, and the steps to cancel on Google Play or on an iPhone or iPad.
+- [What is color by number, and how does it work for young kids?](https://backflippedstudios.com/color-by-numbers/guides/what-is-color-by-number/): How a numbered picture and a color key work, and why a child can do it before they can read.
+- [How to keep a toddler busy on a plane](https://backflippedstudios.com/color-by-numbers/guides/keep-toddler-busy-on-plane/): A packing list of small activities, how to pace them through a flight, and how to prepare a tablet that works with no connection.
+- [How to tell if a kids app has ads or in-app purchase traps](https://backflippedstudios.com/color-by-numbers/guides/how-to-tell-kids-app-has-ads/): What the store labels show, what they leave out, and a five-minute test to run before your child plays.
+- [What data do kids apps collect, and how can you check?](https://backflippedstudios.com/color-by-numbers/guides/what-data-kids-apps-collect/): The kinds of data a children's app can gather, where the store privacy labels are, and what they leave out.
+- [How to lock a phone or tablet to one app for a toddler](https://backflippedstudios.com/color-by-numbers/guides/lock-phone-to-one-app-toddler/): Step-by-step Guided Access on iPhone and iPad, app pinning on Android, and the things locking to one app does not cover.
+- [How to stop kids making in-app purchases](https://backflippedstudios.com/color-by-numbers/guides/stop-kids-in-app-purchases/): The Google Play and Screen Time settings that stop a child spending money in an app, and what those settings do not cover.
+- [How to check if an app works offline before a trip](https://backflippedstudios.com/color-by-numbers/guides/check-app-works-offline/): Why apps stop working without a connection, and an airplane mode test that shows which ones will survive a flight.
+- [Number recognition activities for preschoolers to try at home](https://backflippedstudios.com/color-by-numbers/guides/number-recognition-activities-at-home/): Low-prep number hunts, matching games, movement games and art ideas for a preschooler, with no worksheets needed.
+- [Easy pixel art for young kids: what it is and how to start](https://backflippedstudios.com/color-by-numbers/guides/pixel-art-for-young-kids/): What pixel art is, and ways a preschooler can make it with squared paper, sticky notes, blocks or a tablet.
+- [Quiet time activities for toddlers and preschoolers](https://backflippedstudios.com/color-by-numbers/guides/quiet-time-activities-toddlers/): Calm, low-noise things a child aged 2 to 5 can do alone, and how to set up a quiet time routine.
+- [What is a parental gate in a kids app?](https://backflippedstudios.com/color-by-numbers/guides/what-is-a-parental-gate/): What the adults-only question in a children's app is for, what it protects, and where its limits are.
+- [What to look for in apps for 2 year olds](https://backflippedstudios.com/color-by-numbers/guides/choosing-apps-for-2-year-old/): A parent's checklist for a toddler's first apps: usability, ads and purchases, data, pacing and a five-minute test.
+- [How to end screen time without a tantrum](https://backflippedstudios.com/color-by-numbers/guides/end-screen-time-without-tantrum/): Practical ways to make the end of a toddler's screen time more predictable, and what to do when the protest comes anyway.
+- [How free trials work in kids apps, and how to cancel](https://backflippedstudios.com/color-by-numbers/guides/kids-app-free-trial-cancel/): When a free trial turns into a charge, and the steps to cancel on Google Play or on an iPhone or iPad.
 
 ## Printables
 
-- [Free color by number printables to print or color online](https://acorbin3.github.io/color-by-numbers/printables/): All 49 color by number pictures: easy, medium, harder and seasonal.
-- [Heart color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/heart-color-by-number/): 10 by 10 grid, 3 colors: red, pink and purple.
-- [Star color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/star-color-by-number/): 10 by 10 grid, 3 colors: yellow, orange and black.
-- [Apple color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/apple-color-by-number/): 10 by 10 grid, 4 colors: red, green, brown and pink.
-- [Sun color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/sun-color-by-number/): 10 by 10 grid, 3 colors: yellow, orange and black.
-- [Fish color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/fish-color-by-number/): 10 by 10 grid, 3 colors: orange, yellow and blue.
-- [Flower color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/flower-color-by-number/): 10 by 10 grid, 3 colors: pink, yellow and green.
-- [Balloon color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/balloon-color-by-number/): 10 by 10 grid, 3 colors: red, pink and black.
-- [Ball color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/ball-color-by-number/): 10 by 10 grid, 3 colors: red, yellow and blue.
-- [Moon and stars color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/moon-color-by-number/): 10 by 10 grid, 3 colors: yellow, blue and orange.
-- [Rain cloud color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/rain-cloud-color-by-number/): 10 by 10 grid, 3 colors: gray, blue and yellow.
-- [Cat face color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/cat-color-by-number/): 12 by 12 grid, 4 colors: orange, pink, green and black.
-- [Dog face color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/dog-color-by-number/): 12 by 12 grid, 4 colors: yellow, brown, black and pink.
-- [Butterfly color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/butterfly-color-by-number/): 12 by 12 grid, 4 colors: purple, pink, yellow and black.
-- [Rainbow color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/rainbow-color-by-number/): 14 by 14 grid, 6 colors: red, orange, yellow, green, blue and purple.
-- [House color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/house-color-by-number/): 12 by 12 grid, 5 colors: red, yellow, light blue, brown and green.
-- [Car color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/car-color-by-number/): 12 by 12 grid, 5 colors: red, light blue, black, gray and yellow.
-- [Sailboat color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/boat-color-by-number/): 12 by 12 grid, 4 colors: red, yellow, brown and blue.
-- [Apple tree color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/tree-color-by-number/): 12 by 12 grid, 4 colors: green, brown, red and light green.
-- [Ladybug color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/ladybug-color-by-number/): 13 by 13 grid, 4 colors: red, black, green and brown.
-- [Cupcake color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/cupcake-color-by-number/): 12 by 12 grid, 5 colors: pink, red, blue, light blue and yellow.
-- [Ice cream cone color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/ice-cream-color-by-number/): 12 by 12 grid, 5 colors: pink, light green, orange, brown and red.
-- [Mushroom color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/mushroom-color-by-number/): 12 by 12 grid, 4 colors: red, yellow, brown and green.
-- [Rocket color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/rocket-color-by-number/): 14 by 14 grid, 5 colors: gray, red, blue, orange and yellow.
-- [Duck color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/duck-color-by-number/): 12 by 12 grid, 4 colors: yellow, orange, blue and light blue.
-- [Turtle color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/turtle-color-by-number/): 14 by 14 grid, 4 colors: brown, green, orange and yellow.
-- [Bee color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/bee-color-by-number/): 12 by 12 grid, 5 colors: yellow, black, light blue, pink and green.
-- [Dinosaur color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/dinosaur-color-by-number/): 16 by 16 grid, 5 colors: green, orange, black, brown and yellow.
-- [Unicorn color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/unicorn-color-by-number/): 18 by 18 grid, 6 colors: pink, purple, blue, yellow, gray and light green.
-- [Robot color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/robot-color-by-number/): 16 by 16 grid, 7 colors: gray, blue, red, yellow, black, light blue and orange.
-- [Owl color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/owl-color-by-number/): 16 by 16 grid, 5 colors: brown, yellow, orange, black and green.
-- [Fox color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/fox-color-by-number/): 16 by 16 grid, 5 colors: orange, brown, pink, yellow and black.
-- [Whale color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/whale-color-by-number/): 16 by 16 grid, 5 colors: blue, light blue, black, yellow and orange.
-- [Tractor color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/tractor-color-by-number/): 16 by 16 grid, 7 colors: red, black, yellow, light blue, gray, green and brown.
-- [Train engine color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/train-color-by-number/): 16 by 16 grid, 7 colors: blue, red, black, yellow, gray, light blue and brown.
-- [Castle color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/castle-color-by-number/): 20 by 20 grid, 6 colors: gray, red, yellow, brown, blue and green.
-- [Pumpkin color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/pumpkin-color-by-number/): 12 by 12 grid, 4 colors: orange, brown, green and yellow.
-- [Jack-o'-lantern color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/jack-o-lantern-color-by-number/): 14 by 14 grid, 4 colors: orange, black, brown and green.
-- [Ghost color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/ghost-color-by-number/): 12 by 12 grid, 3 colors: purple, black and yellow.
-- [Christmas tree color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/christmas-tree-color-by-number/): 14 by 14 grid, 5 colors: green, yellow, red, blue and brown.
-- [Snowman color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/snowman-color-by-number/): 14 by 14 grid, 5 colors: light blue, black, orange, red and brown.
-- [Gingerbread person color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/gingerbread-color-by-number/): 14 by 14 grid, 4 colors: brown, black, green and red.
-- [Easter egg color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/easter-egg-color-by-number/): 12 by 12 grid, 5 colors: pink, yellow, light blue, purple and light green.
-- [Bunny color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/bunny-color-by-number/): 14 by 14 grid, 4 colors: gray, pink, black and light green.
-- [Valentine heart with an arrow color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/valentine-heart-color-by-number/): 14 by 14 grid, 5 colors: red, pink, brown, gray and purple.
-- [Turkey color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/turkey-color-by-number/): 16 by 16 grid, 5 colors: brown, red, orange, yellow and black.
-- [Shamrock color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/shamrock-color-by-number/): 12 by 12 grid, 3 colors: green, light green and brown.
-- [Penguin color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/penguin-color-by-number/): 14 by 14 grid, 4 colors: black, orange, red and light blue.
-- [Mitten color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/mitten-color-by-number/): 12 by 12 grid, 4 colors: red, yellow, light blue and blue.
-- [Bat color by number, to print or color online](https://acorbin3.github.io/color-by-numbers/printables/bat-color-by-number/): 14 by 14 grid, 3 colors: black, purple and yellow.
+- [Free color by number printables to print or color online](https://backflippedstudios.com/color-by-numbers/printables/): All 49 color by number pictures: easy, medium, harder and seasonal.
+- [Heart color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/heart-color-by-number/): 10 by 10 grid, 3 colors: red, pink and purple.
+- [Star color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/star-color-by-number/): 10 by 10 grid, 3 colors: yellow, orange and black.
+- [Apple color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/apple-color-by-number/): 10 by 10 grid, 4 colors: red, green, brown and pink.
+- [Sun color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/sun-color-by-number/): 10 by 10 grid, 3 colors: yellow, orange and black.
+- [Fish color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/fish-color-by-number/): 10 by 10 grid, 3 colors: orange, yellow and blue.
+- [Flower color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/flower-color-by-number/): 10 by 10 grid, 3 colors: pink, yellow and green.
+- [Balloon color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/balloon-color-by-number/): 10 by 10 grid, 3 colors: red, pink and black.
+- [Ball color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/ball-color-by-number/): 10 by 10 grid, 3 colors: red, yellow and blue.
+- [Moon and stars color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/moon-color-by-number/): 10 by 10 grid, 3 colors: yellow, blue and orange.
+- [Rain cloud color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/rain-cloud-color-by-number/): 10 by 10 grid, 3 colors: gray, blue and yellow.
+- [Cat face color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/cat-color-by-number/): 12 by 12 grid, 4 colors: orange, pink, green and black.
+- [Dog face color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/dog-color-by-number/): 12 by 12 grid, 4 colors: yellow, brown, black and pink.
+- [Butterfly color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/butterfly-color-by-number/): 12 by 12 grid, 4 colors: purple, pink, yellow and black.
+- [Rainbow color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/rainbow-color-by-number/): 14 by 14 grid, 6 colors: red, orange, yellow, green, blue and purple.
+- [House color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/house-color-by-number/): 12 by 12 grid, 5 colors: red, yellow, light blue, brown and green.
+- [Car color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/car-color-by-number/): 12 by 12 grid, 5 colors: red, light blue, black, gray and yellow.
+- [Sailboat color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/boat-color-by-number/): 12 by 12 grid, 4 colors: red, yellow, brown and blue.
+- [Apple tree color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/tree-color-by-number/): 12 by 12 grid, 4 colors: green, brown, red and light green.
+- [Ladybug color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/ladybug-color-by-number/): 13 by 13 grid, 4 colors: red, black, green and brown.
+- [Cupcake color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/cupcake-color-by-number/): 12 by 12 grid, 5 colors: pink, red, blue, light blue and yellow.
+- [Ice cream cone color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/ice-cream-color-by-number/): 12 by 12 grid, 5 colors: pink, light green, orange, brown and red.
+- [Mushroom color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/mushroom-color-by-number/): 12 by 12 grid, 4 colors: red, yellow, brown and green.
+- [Rocket color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/rocket-color-by-number/): 14 by 14 grid, 5 colors: gray, red, blue, orange and yellow.
+- [Duck color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/duck-color-by-number/): 12 by 12 grid, 4 colors: yellow, orange, blue and light blue.
+- [Turtle color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/turtle-color-by-number/): 14 by 14 grid, 4 colors: brown, green, orange and yellow.
+- [Bee color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/bee-color-by-number/): 12 by 12 grid, 5 colors: yellow, black, light blue, pink and green.
+- [Dinosaur color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/dinosaur-color-by-number/): 16 by 16 grid, 5 colors: green, orange, black, brown and yellow.
+- [Unicorn color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/unicorn-color-by-number/): 18 by 18 grid, 6 colors: pink, purple, blue, yellow, gray and light green.
+- [Robot color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/robot-color-by-number/): 16 by 16 grid, 7 colors: gray, blue, red, yellow, black, light blue and orange.
+- [Owl color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/owl-color-by-number/): 16 by 16 grid, 5 colors: brown, yellow, orange, black and green.
+- [Fox color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/fox-color-by-number/): 16 by 16 grid, 5 colors: orange, brown, pink, yellow and black.
+- [Whale color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/whale-color-by-number/): 16 by 16 grid, 5 colors: blue, light blue, black, yellow and orange.
+- [Tractor color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/tractor-color-by-number/): 16 by 16 grid, 7 colors: red, black, yellow, light blue, gray, green and brown.
+- [Train engine color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/train-color-by-number/): 16 by 16 grid, 7 colors: blue, red, black, yellow, gray, light blue and brown.
+- [Castle color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/castle-color-by-number/): 20 by 20 grid, 6 colors: gray, red, yellow, brown, blue and green.
+- [Pumpkin color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/pumpkin-color-by-number/): 12 by 12 grid, 4 colors: orange, brown, green and yellow.
+- [Jack-o'-lantern color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/jack-o-lantern-color-by-number/): 14 by 14 grid, 4 colors: orange, black, brown and green.
+- [Ghost color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/ghost-color-by-number/): 12 by 12 grid, 3 colors: purple, black and yellow.
+- [Christmas tree color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/christmas-tree-color-by-number/): 14 by 14 grid, 5 colors: green, yellow, red, blue and brown.
+- [Snowman color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/snowman-color-by-number/): 14 by 14 grid, 5 colors: light blue, black, orange, red and brown.
+- [Gingerbread person color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/gingerbread-color-by-number/): 14 by 14 grid, 4 colors: brown, black, green and red.
+- [Easter egg color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/easter-egg-color-by-number/): 12 by 12 grid, 5 colors: pink, yellow, light blue, purple and light green.
+- [Bunny color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/bunny-color-by-number/): 14 by 14 grid, 4 colors: gray, pink, black and light green.
+- [Valentine heart with an arrow color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/valentine-heart-color-by-number/): 14 by 14 grid, 5 colors: red, pink, brown, gray and purple.
+- [Turkey color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/turkey-color-by-number/): 16 by 16 grid, 5 colors: brown, red, orange, yellow and black.
+- [Shamrock color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/shamrock-color-by-number/): 12 by 12 grid, 3 colors: green, light green and brown.
+- [Penguin color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/penguin-color-by-number/): 14 by 14 grid, 4 colors: black, orange, red and light blue.
+- [Mitten color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/mitten-color-by-number/): 12 by 12 grid, 4 colors: red, yellow, light blue and blue.
+- [Bat color by number, to print or color online](https://backflippedstudios.com/color-by-numbers/printables/bat-color-by-number/): 14 by 14 grid, 3 colors: black, purple and yellow.
 
 ## Themes
 
-- [Color by number pictures by theme and season](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/): Color by number pictures gathered by subject, by holiday and by season.
-- [Animal color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/animal-color-by-number/): Pets, garden bugs, sea creatures and woodland faces, from 10 by 10 up to 18 by 18.
-- [Vehicle color by number printables: car, boat, rocket, tractor and train](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/vehicle-color-by-number/): A car, a sailboat, a rocket, a tractor and a train engine, from 12 by 12 to 16 by 16.
-- [Food color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/food-color-by-number/): An apple, a cupcake, an ice cream cone, a pumpkin and a gingerbread person.
-- [Easy color by number for toddlers and preschoolers](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/easy-color-by-number/): The ten smallest pictures: 10 by 10 grids with three or four colors.
-- [Color by number 1 to 5: pictures that use only the first five numbers](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/color-by-number-1-5/): Every picture that stops at 3, 4 or 5, listed by its highest number.
-- [Halloween color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/halloween-color-by-number/): A jack-o'-lantern, a ghost, a bat, a pumpkin, a moon, a cat and an owl. Nothing scary.
-- [Christmas color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/christmas-color-by-number/): A Christmas tree, a snowman, a gingerbread person, a star and a mitten.
-- [Easter color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/easter-color-by-number/): An Easter egg, a bunny, a duck, a flower and a butterfly.
-- [Valentine's Day color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/valentines-day-color-by-number/): A heart with an arrow, a simple heart, a flower, a cupcake and a balloon.
-- [Thanksgiving and fall color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/thanksgiving-color-by-number/): A turkey, a pumpkin, an apple, an apple tree, an owl and a fox.
-- [Spring color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/spring-color-by-number/): Flowers, garden bugs, a rain cloud, a rainbow, a shamrock and Easter pictures.
-- [Summer color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/summer-color-by-number/): A sun, a fish, a ball, an ice cream cone, a sailboat, a turtle and a whale.
-- [Winter color by number printables](https://acorbin3.github.io/color-by-numbers/color-by-number-themes/winter-color-by-number/): A snowman, a penguin, a mitten, a Christmas tree, a gingerbread person and a moon.
+- [Color by number pictures by theme and season](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/): Color by number pictures gathered by subject, by holiday and by season.
+- [Animal color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/animal-color-by-number/): Pets, garden bugs, sea creatures and woodland faces, from 10 by 10 up to 18 by 18.
+- [Vehicle color by number printables: car, boat, rocket, tractor and train](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/vehicle-color-by-number/): A car, a sailboat, a rocket, a tractor and a train engine, from 12 by 12 to 16 by 16.
+- [Food color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/food-color-by-number/): An apple, a cupcake, an ice cream cone, a pumpkin and a gingerbread person.
+- [Easy color by number for toddlers and preschoolers](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/easy-color-by-number/): The ten smallest pictures: 10 by 10 grids with three or four colors.
+- [Color by number 1 to 5: pictures that use only the first five numbers](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/color-by-number-1-5/): Every picture that stops at 3, 4 or 5, listed by its highest number.
+- [Halloween color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/halloween-color-by-number/): A jack-o'-lantern, a ghost, a bat, a pumpkin, a moon, a cat and an owl. Nothing scary.
+- [Christmas color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/christmas-color-by-number/): A Christmas tree, a snowman, a gingerbread person, a star and a mitten.
+- [Easter color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/easter-color-by-number/): An Easter egg, a bunny, a duck, a flower and a butterfly.
+- [Valentine's Day color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/valentines-day-color-by-number/): A heart with an arrow, a simple heart, a flower, a cupcake and a balloon.
+- [Thanksgiving and fall color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/thanksgiving-color-by-number/): A turkey, a pumpkin, an apple, an apple tree, an owl and a fox.
+- [Spring color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/spring-color-by-number/): Flowers, garden bugs, a rain cloud, a rainbow, a shamrock and Easter pictures.
+- [Summer color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/summer-color-by-number/): A sun, a fish, a ball, an ice cream cone, a sailboat, a turtle and a whale.
+- [Winter color by number printables](https://backflippedstudios.com/color-by-numbers/color-by-number-themes/winter-color-by-number/): A snowman, a penguin, a mitten, a Christmas tree, a gingerbread person and a moon.
 
 ## Common questions
 
@@ -118,7 +118,7 @@ Color by Numbers is a mobile app by Backflipped Studios LLC (https://backflipped
 
 # A coloring app for 2 year olds, where any tap colors
 
-URL: https://acorbin3.github.io/color-by-numbers/coloring-app-2-year-olds/
+URL: https://backflippedstudios.com/color-by-numbers/coloring-app-2-year-olds/
 
 Color by Numbers has an Easy mode made for two-year-olds. With it switched on, any tap on a blank shape fills it with the right color, so your child does not have to match numbers or aim carefully. The app is on Google Play now, and an iPhone and iPad version is coming soon.
 
@@ -162,7 +162,7 @@ An undo button sits next to it and takes back the last fill. Nothing in the app 
 
 # A coloring app with no reading, for kids who can't read yet
 
-URL: https://acorbin3.github.io/color-by-numbers/coloring-app-no-reading/
+URL: https://backflippedstudios.com/color-by-numbers/coloring-app-no-reading/
 
 Color by Numbers is a coloring app for ages 2 to 5 that a child can use without reading a word. Picture groups are round buttons with a picture on them, feedback comes as movement and sound, and hints appear by themselves. You can get it on Google Play today. The iPhone and iPad version is coming soon.
 
@@ -197,7 +197,7 @@ For the youngest children there is also Easy mode, where any tap fills a shape w
 
 # A toddler coloring app with no ads
 
-URL: https://acorbin3.github.io/color-by-numbers/toddler-coloring-app-no-ads/
+URL: https://backflippedstudios.com/color-by-numbers/toddler-coloring-app-no-ads/
 
 Color by Numbers shows no advertising at all, on free pictures as well as paid ones. Children see no links to websites, app stores or other apps, and anything that involves money sits behind a question for grown-ups. The app is free to download on Google Play, and an iPhone and iPad version is coming soon.
 
@@ -234,7 +234,7 @@ The subscription screen opens only after a correct answer. Settings works the sa
 
 # A kids coloring app with no data collection about your child
 
-URL: https://acorbin3.github.io/color-by-numbers/coloring-app-no-data-collection/
+URL: https://backflippedstudios.com/color-by-numbers/coloring-app-no-data-collection/
 
 Color by Numbers is designed to collect nothing about your child. It has no accounts, asks for no name or age, and contains no analytics or tracking software. Coloring progress stays on the device. This page lists the two things the app does send over the internet, so you can decide before you install it from Google Play.
 
@@ -275,7 +275,7 @@ The app is built to comply with COPPA in the United States, the GDPR in the EU a
 
 # An offline coloring app for toddlers, for planes and car rides
 
-URL: https://acorbin3.github.io/color-by-numbers/offline-coloring-app-toddlers/
+URL: https://backflippedstudios.com/color-by-numbers/offline-coloring-app-toddlers/
 
 Color by Numbers keeps working with no Wi-Fi or mobile data. Every picture already on the device can be opened, colored and finished offline, and progress saves on the device. Open the app once while you are online before a trip so it can download its picture catalog. It is on Google Play now, with iPhone and iPad coming soon.
 
@@ -318,7 +318,7 @@ Pictures your child has started move to the front of the home screen, which make
 
 # Pixel art coloring for kids, where one tap fills a whole block
 
-URL: https://acorbin3.github.io/color-by-numbers/pixel-art-coloring-kids/
+URL: https://backflippedstudios.com/color-by-numbers/pixel-art-coloring-kids/
 
 Color by Numbers includes pixel art pictures made for ages 2 to 5. Your child picks a numbered paint pot and taps a square, and the whole block of touching squares with that number fills at once. There is no square-by-square tapping. The app is on Google Play now, and coming soon for iPhone and iPad.
 
@@ -353,7 +353,7 @@ With Easy mode switched on, a tap fills a block with its right color whichever p
 
 # What is color by number, and how does it work for young kids?
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/what-is-color-by-number/
+URL: https://backflippedstudios.com/color-by-numbers/guides/what-is-color-by-number/
 
 Color by number is a coloring activity where every area of a picture carries a number, and a key shows which color each number stands for. You fill each area with its color and the picture appears. A child can do it before they read, because the job is to match one mark to another.
 
@@ -405,7 +405,7 @@ A tap with the wrong pot selected brings no message. The picture gives a short s
 
 # How to keep a toddler busy on a plane
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/keep-toddler-busy-on-plane/
+URL: https://backflippedstudios.com/color-by-numbers/guides/keep-toddler-busy-on-plane/
 
 Pack several small activities and swap them often, because a toddler rarely stays with one thing for long. Bring a mix of quiet things to handle, snacks, and a phone or tablet set up to work with no connection. Then hold the screen back until the other things have run out.
 
@@ -464,7 +464,7 @@ Tap-to-color apps suit a plane seat because each picture is short and nothing is
 
 # How to tell if a kids app has ads or in-app purchase traps
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/how-to-tell-kids-app-has-ads/
+URL: https://backflippedstudios.com/color-by-numbers/guides/how-to-tell-kids-app-has-ads/
 
 Check the store listing before you install. On Google Play, an app that shows ads carries a Contains ads label, and both Google Play and the App Store mark apps that offer in-app purchases. Then spend five minutes in the app yourself, because the labels do not cover everything.
 
@@ -518,7 +518,7 @@ For comparison, here is our own app measured against the same list. Color by Num
 
 # What data do kids apps collect, and how can you check?
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/what-data-kids-apps-collect/
+URL: https://backflippedstudios.com/color-by-numbers/guides/what-data-kids-apps-collect/
 
 It varies a great deal. Some kids apps collect nothing, and others gather device identifiers, usage records, location or account details, often through advertising and analytics software built into the app. You can check before you install by reading the Data safety section on Google Play or the App Privacy section on the App Store.
 
@@ -574,7 +574,7 @@ Here is how the checks come out for our own app. Color by Numbers has no account
 
 # How to lock a phone or tablet to one app for a toddler
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/lock-phone-to-one-app-toddler/
+URL: https://backflippedstudios.com/color-by-numbers/guides/lock-phone-to-one-app-toddler/
 
 Both main phone systems have a built-in way to do this. On an iPhone or iPad it is called Guided Access, and on Android it is called app pinning. Each keeps the device in one app until you enter a passcode, so a toddler cannot swipe out to the home screen, your messages or the store.
 
@@ -635,7 +635,7 @@ Some apps do part of this job themselves. In Color by Numbers the screens a chil
 
 # How to stop kids making in-app purchases
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/stop-kids-in-app-purchases/
+URL: https://backflippedstudios.com/color-by-numbers/guides/stop-kids-in-app-purchases/
 
 Set the store so that every purchase needs your password, fingerprint or face. On Google Play the setting is called Purchase verification, and on an iPhone or iPad you can go further and block in-app purchases completely in Screen Time. Either takes a couple of minutes.
 
@@ -689,7 +689,7 @@ Store verification stops the charge. A good kids app also stops the child reachi
 
 # How to check if an app works offline before a trip
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/check-app-works-offline/
+URL: https://backflippedstudios.com/color-by-numbers/guides/check-app-works-offline/
 
 The only reliable check is to try it. Open the app once on Wi-Fi so it can download what it needs, switch the device to airplane mode, close the app and open it again. Store listings rarely say clearly whether an app works offline, so a five-minute test at home is worth more than the description.
 
@@ -741,7 +741,7 @@ For the rest of the travel bag, see how to keep a toddler busy on a plane.
 
 # Number recognition activities for preschoolers to try at home
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/number-recognition-activities-at-home/
+URL: https://backflippedstudios.com/color-by-numbers/guides/number-recognition-activities-at-home/
 
 Number recognition means knowing a written numeral when you see it, such as pointing to the 3 on a front door. The simplest activities at home put numerals in front of your child during things you already do: spotting them on a walk, matching cards, hopping along a chalk line. Start with a few numbers and keep each game short.
 
@@ -803,7 +803,7 @@ A color by number app is one more place a child meets numerals. In Color by Numb
 
 # Easy pixel art for young kids: what it is and how to start
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/pixel-art-for-young-kids/
+URL: https://backflippedstudios.com/color-by-numbers/guides/pixel-art-for-young-kids/
 
 Pixel art is a picture built from small squares on a grid, with each square filled in one flat color. Young children can make it with things you already have, such as squared paper and crayons, sticky notes on a wall, or blocks on a base plate. Keep the grid small and the squares big.
 
@@ -857,7 +857,7 @@ Color by Numbers does this with its pixel pictures. Your child picks a numbered 
 
 # Quiet time activities for toddlers and preschoolers
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/quiet-time-activities-toddlers/
+URL: https://backflippedstudios.com/color-by-numbers/guides/quiet-time-activities-toddlers/
 
 Good quiet time activities are ones a toddler can do alone, with little noise and no way of getting them wrong. Books, stickers, modeling dough, simple puzzles and water painting all fit. Offer two or three choices in a calm spot and keep to the same routine each day.
 
@@ -921,7 +921,7 @@ Tap-to-color apps tend to pass this test. In Color by Numbers there is no clock 
 
 # What is a parental gate in a kids app?
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/what-is-a-parental-gate/
+URL: https://backflippedstudios.com/color-by-numbers/guides/what-is-a-parental-gate/
 
 A parental gate is a small task inside a children's app that an adult can do and a young child cannot, such as a multiplication question. It sits in front of the parts of the app meant for adults: purchases, links to the outside and settings. It belongs to the app and is separate from the parental controls on your phone.
 
@@ -982,7 +982,7 @@ The gate appears in two places: when the cog for Settings is tapped, and when a 
 
 # What to look for in apps for 2 year olds
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/choosing-apps-for-2-year-old/
+URL: https://backflippedstudios.com/color-by-numbers/guides/choosing-apps-for-2-year-old/
 
 Look for an app your child can work with one finger and no reading, that shows no ads, keeps purchases away from the child and has natural stopping points. Then test it yourself for five minutes before your child sees it. The checklist below covers what to check and why.
 
@@ -1048,7 +1048,7 @@ The app is not entirely free. About 35 pictures are free to color, and an option
 
 # How to end screen time without a tantrum
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/end-screen-time-without-tantrum/
+URL: https://backflippedstudios.com/color-by-numbers/guides/end-screen-time-without-tantrum/
 
 Agree the ending before the screen comes out, stop at a natural break such as the end of an episode or a finished picture, and have the next thing ready. A clear, predictable ending is easier on most toddlers than a device that suddenly disappears. None of this works every time, and some protest is normal.
 
@@ -1096,7 +1096,7 @@ Coloring apps often work this way. In Color by Numbers each picture ends with co
 
 # How free trials work in kids apps, and how to cancel
 
-URL: https://acorbin3.github.io/color-by-numbers/guides/kids-app-free-trial-cancel/
+URL: https://backflippedstudios.com/color-by-numbers/guides/kids-app-free-trial-cancel/
 
 A free trial in an app is a subscription that starts now and charges later. You confirm it with the store's payment method at the start, and the first charge happens when the trial ends unless you cancel before then. Deleting the app does not cancel it, so cancel in your Google Play or Apple account.
 
