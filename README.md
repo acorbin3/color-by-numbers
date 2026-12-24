@@ -1,0 +1,5 @@
+# Color by Numbers website
+
+Landing pages for Color by Numbers by Backflipped Studios. Live at https://acorbin3.github.io/color-by-numbers/
+
+These files are generated. Edit the copy in the `app-landing-pages` project (`content/color-by-numbers.json`) and run `python3 build.py color-by-numbers`, then commit and push this folder.
